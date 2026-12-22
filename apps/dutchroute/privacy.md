@@ -25,7 +25,8 @@ This privacy policy explains how the **DutchRoute** mobile app for iOS and Andro
 To show you the right steps, the app saves the following **only on your own device**, using the phone's local app storage:
 
 - your answers to the six start questions: passport group (EU/EEA/Swiss or another country), reason for moving, city, age group (under 30, or 30 or older), whether children are moving with you, and whether you are expecting or planning a baby;
-- the checklist steps you have ticked off.
+- the checklist steps you have ticked off;
+- whether you skipped the start questions.
 
 I cannot see this information, and it is not backed up to any server operated by me. (Your phone's own system backup, such as iCloud or Google device backup, may include app data according to your device settings.)
 
