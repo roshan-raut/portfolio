@@ -7,3 +7,11 @@
   platforms: [iOS, Android]
   bundle_id: "com.namastedutch.app"
   contact_email: "rozen8685@gmail.com"   # must match the developer email in Play Console / App Store Connect
+- name: "DutchRoute"
+  slug: "dutchroute"
+  emoji: "🚲"
+  icon: "/assets/images/dutchroute.png"   # optional: shown instead of the emoji
+  tagline: "Find your way in the Netherlands — a step-by-step route, guides and calculators for expats."
+  platforms: [iOS, Android]
+  bundle_id: "nl.dutchroute.app"
+  contact_email: "rozen8685@gmail.com"   # must match the developer email in Play Console / App Store Connect

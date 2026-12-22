@@ -520,3 +520,6 @@ a.card:hover::before { opacity: 1; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* App icon shown in place of an emoji */
+.app-icon { display: inline-block; width: 1.35em; height: 1.35em; border-radius: 22%; vertical-align: -0.3em; margin: 0; }
